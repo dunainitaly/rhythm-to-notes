@@ -41,8 +41,8 @@ Adjust these parameters in `main.py`:
 
 ```python
 loudness_threshold = 0.035  # Beat detection sensitivity
-beat_separation = 0.06      # Minimum time between beats (seconds)
-metronome = 150             # Tempo (BPM)
+beat_separation = 0.06  # Minimum time between beats (seconds)
+metronome = 150  # Tempo (BPM)
 ```
 
 ## Requirements
